@@ -1,0 +1,9 @@
+source scl_source enable gcc-toolset-14
+
+export PHLEX_WORK_DIR=$PWD/scratch-phlex
+source ${PHLEX_WORK_DIR}/spack/share/spack/setup-env.sh
+
+export SPACK_USER_CONFIG_PATH="$PWD/dotspack"
+export SPACK_USER_CACHE_PATH="$PWD/dotspack"
+
+spack env activate my-phlex-environment
